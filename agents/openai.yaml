@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业信息源侦察"
+  short_description: "输入任意行业，自动发现、验证、分级并推荐高价值持续信息源"
+  default_prompt: "使用 $discover-industry-sources 为我梳理这个行业最值得持续关注的信息源。"
