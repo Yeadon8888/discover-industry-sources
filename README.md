@@ -1,3 +1,5 @@
+
+
 # Discover Industry Sources
 
 > 输入一个行业，发现、验证并分级它最值得长期关注的信息源。
@@ -90,6 +92,7 @@ sources:
       rss: "https://example.com/feed.xml"
       api: null
       email: true
+    verified_at: "YYYY-MM-DD"
 ```
 
 Skill 不会猜测 RSS 或 API 地址；只有实际打开并验证后才会写入。
@@ -136,4 +139,3 @@ discover-industry-sources/
 ## Contributing
 
 欢迎通过 [Issues](https://github.com/Yeadon8888/discover-industry-sources/issues) 提交行业案例、来源分类建议或问题，也欢迎发起 Pull Request。
-
